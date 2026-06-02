@@ -1,0 +1,11 @@
+[35mDEBUG   [0m asyncio:selector_events.py:64 Using selector: KqueueSelector
+[32mINFO    [0m conftest:conftest.py:149 ============================================================
+[32mINFO    [0m conftest:conftest.py:150 Starting test: test_home_page_loads
+[32mINFO    [0m conftest:conftest.py:151 ============================================================
+[32mINFO    [0m HomePage:base_page.py:43 Navigating to: https://way2automation.com/way2auto_jquery/index.php
+[32mINFO    [0m HomePage:home_page.py:29 Checking if home page is loaded
+[32mINFO    [0m HomePage:base_page.py:161 Checking visibility: a img[alt='Way2automation']
+[32mINFO    [0m tests.test_home:test_home.py:29 ✓ Home page loaded successfully
+[32mINFO    [0m conftest:conftest.py:155 ============================================================
+[32mINFO    [0m conftest:conftest.py:156 Finished test: test_home_page_loads
+[32mINFO    [0m conftest:conftest.py:157 ============================================================

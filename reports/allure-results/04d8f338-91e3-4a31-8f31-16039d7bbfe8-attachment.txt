@@ -1,0 +1,9 @@
+[32mINFO    [0m conftest:conftest.py:149 ============================================================
+[32mINFO    [0m conftest:conftest.py:150 Starting test: test_registration_form_visible
+[32mINFO    [0m conftest:conftest.py:151 ============================================================
+[32mINFO    [0m RegistrationPage:base_page.py:43 Navigating to: https://way2automation.com/way2auto_jquery/index.php
+[32mINFO    [0m RegistrationPage:base_page.py:161 Checking visibility: form:has(input[name='name'])
+[32mINFO    [0m tests.test_registration:test_registration.py:60 ✓ Registration form is visible
+[32mINFO    [0m conftest:conftest.py:155 ============================================================
+[32mINFO    [0m conftest:conftest.py:156 Finished test: test_registration_form_visible
+[32mINFO    [0m conftest:conftest.py:157 ============================================================

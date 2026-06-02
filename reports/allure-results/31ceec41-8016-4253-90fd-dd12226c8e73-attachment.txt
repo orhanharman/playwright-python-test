@@ -1,0 +1,8 @@
+[32mINFO    [0m conftest:conftest.py:149 ============================================================
+[32mINFO    [0m conftest:conftest.py:150 Starting test: test_page_title_validation
+[32mINFO    [0m conftest:conftest.py:151 ============================================================
+[32mINFO    [0m RegistrationPage:base_page.py:43 Navigating to: https://way2automation.com/way2auto_jquery/index.php
+[32mINFO    [0m tests.test_registration:test_registration.py:73 ✓ Page title is correct: Welcome to the Test Site
+[32mINFO    [0m conftest:conftest.py:155 ============================================================
+[32mINFO    [0m conftest:conftest.py:156 Finished test: test_page_title_validation
+[32mINFO    [0m conftest:conftest.py:157 ============================================================

@@ -1,37 +1,142 @@
-2026-06-01 23:36:33 [   DEBUG] Using selector: KqueueSelector
-2026-06-01 23:36:35 [    INFO] ============================================================
-2026-06-01 23:36:35 [    INFO] Starting test: test_complete_registration_form
-2026-06-01 23:36:35 [    INFO] ============================================================
-2026-06-01 23:36:35 [    INFO] Test data loaded: /Users/orhan.harman/Documents/Automation/playwright-python/framework/test_data/registration_data.json
-2026-06-01 23:36:35 [    INFO] Navigating to: https://way2automation.com/way2auto_jquery/index.php
-2026-06-01 23:36:42 [    INFO] Checking visibility: form:has(input[name='name'])
-2026-06-01 23:36:42 [    INFO] ✓ Registration form is visible
-2026-06-01 23:36:42 [    INFO] Registering user: Orhan Test
-2026-06-01 23:36:42 [    INFO] Waiting and filling: form:has(input[name='name']) input[name='name']
-2026-06-01 23:36:42 [    INFO] Waiting for element visible: form:has(input[name='name']) input[name='name']
-2026-06-01 23:36:42 [    INFO] Filling form:has(input[name='name']) input[name='name'] with: Orhan Test
-2026-06-01 23:36:42 [    INFO] Waiting and filling: form:has(input[name='name']) input[name='phone']
-2026-06-01 23:36:42 [    INFO] Waiting for element visible: form:has(input[name='name']) input[name='phone']
-2026-06-01 23:36:42 [    INFO] Filling form:has(input[name='name']) input[name='phone'] with: 5551234567
-2026-06-01 23:36:42 [    INFO] Waiting and filling: form:has(input[name='name']) input[name='email']
-2026-06-01 23:36:42 [    INFO] Waiting for element visible: form:has(input[name='name']) input[name='email']
-2026-06-01 23:36:42 [    INFO] Filling form:has(input[name='name']) input[name='email'] with: orhan.test@example.com
-2026-06-01 23:36:42 [    INFO] Waiting for element visible: form:has(input[name='name']) select[name='country']
-2026-06-01 23:36:42 [    INFO] Selecting 'United States' from form:has(input[name='name']) select[name='country']
-2026-06-01 23:36:42 [    INFO] Waiting and filling: form:has(input[name='name']) input[name='city']
-2026-06-01 23:36:42 [    INFO] Waiting for element visible: form:has(input[name='name']) input[name='city']
-2026-06-01 23:36:42 [    INFO] Filling form:has(input[name='name']) input[name='city'] with: Istanbul
-2026-06-01 23:36:42 [    INFO] Waiting and filling: form:has(input[name='name']) input[name='username']
-2026-06-01 23:36:42 [    INFO] Waiting for element visible: form:has(input[name='name']) input[name='username']
-2026-06-01 23:36:42 [    INFO] Filling form:has(input[name='name']) input[name='username'] with: orhanuser123
-2026-06-01 23:36:42 [    INFO] Waiting and filling: form:has(input[name='name']) input[name='password']
-2026-06-01 23:36:42 [    INFO] Waiting for element visible: form:has(input[name='name']) input[name='password']
-2026-06-01 23:36:42 [    INFO] Filling form:has(input[name='name']) input[name='password'] with: Secr3tPass!
-2026-06-01 23:36:42 [    INFO] Submitting registration form
-2026-06-01 23:36:42 [    INFO] Clicking on: form:has(input[name='name']) input[type='submit']
-2026-06-01 23:36:44 [    INFO] ✓ Registration form filled for: Orhan Test
-2026-06-01 23:36:44 [    INFO] Page title: Welcome to the Test Site
-2026-06-01 23:36:44 [    INFO] ✓ Registration form submitted successfully
-2026-06-01 23:36:44 [    INFO] ============================================================
-2026-06-01 23:36:44 [    INFO] Finished test: test_complete_registration_form
-2026-06-01 23:36:44 [    INFO] ============================================================
+2026-06-02 12:26:57 [   DEBUG] Using selector: KqueueSelector
+2026-06-02 12:26:59 [    INFO] ============================================================
+2026-06-02 12:26:59 [    INFO] Starting test: test_home_page_loads
+2026-06-02 12:26:59 [    INFO] ============================================================
+2026-06-02 12:27:00 [    INFO] Navigating to: https://way2automation.com/way2auto_jquery/index.php
+2026-06-02 12:27:04 [    INFO] Checking if home page is loaded
+2026-06-02 12:27:04 [    INFO] Checking visibility: a img[alt='Way2automation']
+2026-06-02 12:27:04 [    INFO] ✓ Home page loaded successfully
+2026-06-02 12:27:04 [    INFO] ============================================================
+2026-06-02 12:27:04 [    INFO] Finished test: test_home_page_loads
+2026-06-02 12:27:04 [    INFO] ============================================================
+2026-06-02 12:27:04 [    INFO] ============================================================
+2026-06-02 12:27:04 [    INFO] Starting test: test_home_page_title
+2026-06-02 12:27:04 [    INFO] ============================================================
+2026-06-02 12:27:04 [    INFO] Navigating to: https://way2automation.com/way2auto_jquery/index.php
+2026-06-02 12:27:07 [    INFO] Page title: Welcome to the Test Site
+2026-06-02 12:27:07 [    INFO] ✓ Home page title verified: Welcome to the Test Site
+2026-06-02 12:27:07 [    INFO] ============================================================
+2026-06-02 12:27:07 [    INFO] Finished test: test_home_page_title
+2026-06-02 12:27:07 [    INFO] ============================================================
+2026-06-02 12:27:07 [    INFO] ============================================================
+2026-06-02 12:27:07 [    INFO] Starting test: test_menu_items_present
+2026-06-02 12:27:07 [    INFO] ============================================================
+2026-06-02 12:27:07 [    INFO] Navigating to: https://way2automation.com/way2auto_jquery/index.php
+2026-06-02 12:27:09 [    INFO] Found 47 elements: a
+2026-06-02 12:27:09 [    INFO] ✓ Menu items count: 47
+2026-06-02 12:27:09 [    INFO] ============================================================
+2026-06-02 12:27:09 [    INFO] Finished test: test_menu_items_present
+2026-06-02 12:27:09 [    INFO] ============================================================
+2026-06-02 12:27:09 [    INFO] ============================================================
+2026-06-02 12:27:09 [    INFO] Starting test: test_home_page_url
+2026-06-02 12:27:09 [    INFO] ============================================================
+2026-06-02 12:27:10 [    INFO] Navigating to: https://way2automation.com/way2auto_jquery/index.php
+2026-06-02 12:27:12 [    INFO] Current URL: https://way2automation.com/way2auto_jquery/index.php
+2026-06-02 12:27:12 [    INFO] ✓ Home page URL verified: https://way2automation.com/way2auto_jquery/index.php
+2026-06-02 12:27:12 [    INFO] ============================================================
+2026-06-02 12:27:12 [    INFO] Finished test: test_home_page_url
+2026-06-02 12:27:12 [    INFO] ============================================================
+2026-06-02 12:27:12 [    INFO] ============================================================
+2026-06-02 12:27:12 [    INFO] Starting test: test_login_page_title
+2026-06-02 12:27:12 [    INFO] ============================================================
+2026-06-02 12:27:12 [    INFO] Navigating to: https://way2automation.com/way2auto_jquery/index.php
+2026-06-02 12:27:15 [    INFO] Page title: Welcome to the Test Site
+2026-06-02 12:27:15 [    INFO] ✓ Page title verified: Welcome to the Test Site
+2026-06-02 12:27:15 [    INFO] ============================================================
+2026-06-02 12:27:15 [    INFO] Finished test: test_login_page_title
+2026-06-02 12:27:15 [    INFO] ============================================================
+2026-06-02 12:27:15 [    INFO] ============================================================
+2026-06-02 12:27:15 [    INFO] Starting test: test_login_page_loads
+2026-06-02 12:27:15 [    INFO] ============================================================
+2026-06-02 12:27:15 [    INFO] Navigating to: https://way2automation.com/way2auto_jquery/index.php
+2026-06-02 12:27:19 [    INFO] Current URL: https://way2automation.com/way2auto_jquery/index.php
+2026-06-02 12:27:19 [    INFO] ✓ Login page loaded: https://way2automation.com/way2auto_jquery/index.php
+2026-06-02 12:27:19 [    INFO] ============================================================
+2026-06-02 12:27:19 [    INFO] Finished test: test_login_page_loads
+2026-06-02 12:27:19 [    INFO] ============================================================
+2026-06-02 12:27:19 [    INFO] ============================================================
+2026-06-02 12:27:19 [    INFO] Starting test: test_login_page_url
+2026-06-02 12:27:19 [    INFO] ============================================================
+2026-06-02 12:27:19 [    INFO] Navigating to: https://way2automation.com/way2auto_jquery/index.php
+2026-06-02 12:27:22 [    INFO] Current URL: https://way2automation.com/way2auto_jquery/index.php
+2026-06-02 12:27:22 [    INFO] ✓ Page URL verified: https://way2automation.com/way2auto_jquery/index.php
+2026-06-02 12:27:23 [    INFO] ============================================================
+2026-06-02 12:27:23 [    INFO] Finished test: test_login_page_url
+2026-06-02 12:27:23 [    INFO] ============================================================
+2026-06-02 12:27:23 [    INFO] ============================================================
+2026-06-02 12:27:23 [    INFO] Starting test: test_page_navigation
+2026-06-02 12:27:23 [    INFO] ============================================================
+2026-06-02 12:27:23 [    INFO] Navigating to: https://way2automation.com/way2auto_jquery/index.php
+2026-06-02 12:27:25 [    INFO] ✓ Page is navigable, title: Welcome to the Test Site
+2026-06-02 12:27:25 [    INFO] ============================================================
+2026-06-02 12:27:25 [    INFO] Finished test: test_page_navigation
+2026-06-02 12:27:25 [    INFO] ============================================================
+2026-06-02 12:27:25 [    INFO] ============================================================
+2026-06-02 12:27:25 [    INFO] Starting test: test_page_has_content
+2026-06-02 12:27:25 [    INFO] ============================================================
+2026-06-02 12:27:26 [    INFO] Navigating to: https://way2automation.com/way2auto_jquery/index.php
+2026-06-02 12:27:28 [    INFO] ✓ Page has content, length: 47796
+2026-06-02 12:27:28 [    INFO] ============================================================
+2026-06-02 12:27:28 [    INFO] Finished test: test_page_has_content
+2026-06-02 12:27:28 [    INFO] ============================================================
+2026-06-02 12:27:28 [    INFO] ============================================================
+2026-06-02 12:27:28 [    INFO] Starting test: test_complete_registration_form
+2026-06-02 12:27:28 [    INFO] ============================================================
+2026-06-02 12:27:28 [    INFO] Test data loaded: /Users/orhan.harman/Documents/Automation/playwright-python/test_data/registration_data.json
+2026-06-02 12:27:28 [    INFO] Navigating to: https://way2automation.com/way2auto_jquery/index.php
+2026-06-02 12:27:30 [    INFO] Checking visibility: form:has(input[name='name'])
+2026-06-02 12:27:30 [    INFO] ✓ Registration form is visible
+2026-06-02 12:27:30 [    INFO] Registering user: Orhan Test
+2026-06-02 12:27:30 [    INFO] Waiting and filling: form:has(input[name='name']) input[name='name']
+2026-06-02 12:27:30 [    INFO] Waiting for element visible: form:has(input[name='name']) input[name='name']
+2026-06-02 12:27:30 [    INFO] Filling form:has(input[name='name']) input[name='name'] with: Orhan Test
+2026-06-02 12:27:30 [    INFO] Waiting and filling: form:has(input[name='name']) input[name='phone']
+2026-06-02 12:27:30 [    INFO] Waiting for element visible: form:has(input[name='name']) input[name='phone']
+2026-06-02 12:27:30 [    INFO] Filling form:has(input[name='name']) input[name='phone'] with: 5551234567
+2026-06-02 12:27:30 [    INFO] Waiting and filling: form:has(input[name='name']) input[name='email']
+2026-06-02 12:27:30 [    INFO] Waiting for element visible: form:has(input[name='name']) input[name='email']
+2026-06-02 12:27:30 [    INFO] Filling form:has(input[name='name']) input[name='email'] with: orhan.test@example.com
+2026-06-02 12:27:30 [    INFO] Waiting for element visible: form:has(input[name='name']) select[name='country']
+2026-06-02 12:27:30 [    INFO] Selecting 'United States' from form:has(input[name='name']) select[name='country']
+2026-06-02 12:27:30 [    INFO] Waiting and filling: form:has(input[name='name']) input[name='city']
+2026-06-02 12:27:30 [    INFO] Waiting for element visible: form:has(input[name='name']) input[name='city']
+2026-06-02 12:27:30 [    INFO] Filling form:has(input[name='name']) input[name='city'] with: Istanbul
+2026-06-02 12:27:30 [    INFO] Waiting and filling: form:has(input[name='name']) input[name='username']
+2026-06-02 12:27:30 [    INFO] Waiting for element visible: form:has(input[name='name']) input[name='username']
+2026-06-02 12:27:30 [    INFO] Filling form:has(input[name='name']) input[name='username'] with: orhanuser123
+2026-06-02 12:27:30 [    INFO] Waiting and filling: form:has(input[name='name']) input[name='password']
+2026-06-02 12:27:30 [    INFO] Waiting for element visible: form:has(input[name='name']) input[name='password']
+2026-06-02 12:27:30 [    INFO] Filling form:has(input[name='name']) input[name='password'] with: Secr3tPass!
+2026-06-02 12:27:30 [    INFO] Submitting registration form
+2026-06-02 12:27:30 [    INFO] Clicking on: form:has(input[name='name']) input[type='submit']
+2026-06-02 12:27:33 [    INFO] ✓ Registration form filled for: Orhan Test
+2026-06-02 12:27:33 [    INFO] Page title: Welcome to the Test Site
+2026-06-02 12:27:33 [    INFO] ✓ Registration form submitted successfully
+2026-06-02 12:27:33 [    INFO] ============================================================
+2026-06-02 12:27:33 [    INFO] Finished test: test_complete_registration_form
+2026-06-02 12:27:33 [    INFO] ============================================================
+2026-06-02 12:27:33 [    INFO] ============================================================
+2026-06-02 12:27:33 [    INFO] Starting test: test_registration_form_visible
+2026-06-02 12:27:33 [    INFO] ============================================================
+2026-06-02 12:27:33 [    INFO] Navigating to: https://way2automation.com/way2auto_jquery/index.php
+2026-06-02 12:27:35 [    INFO] Checking visibility: form:has(input[name='name'])
+2026-06-02 12:27:35 [    INFO] ✓ Registration form is visible
+2026-06-02 12:27:35 [    INFO] ============================================================
+2026-06-02 12:27:35 [    INFO] Finished test: test_registration_form_visible
+2026-06-02 12:27:35 [    INFO] ============================================================
+2026-06-02 12:27:35 [    INFO] ============================================================
+2026-06-02 12:27:35 [    INFO] Starting test: test_page_title_validation
+2026-06-02 12:27:35 [    INFO] ============================================================
+2026-06-02 12:27:35 [    INFO] Navigating to: https://way2automation.com/way2auto_jquery/index.php
+2026-06-02 12:27:38 [    INFO] ✓ Page title is correct: Welcome to the Test Site
+2026-06-02 12:27:38 [    INFO] ============================================================
+2026-06-02 12:27:38 [    INFO] Finished test: test_page_title_validation
+2026-06-02 12:27:38 [    INFO] ============================================================
+2026-06-02 12:27:38 [    INFO] ============================================================
+2026-06-02 12:27:38 [    INFO] Starting test: test_page_url_validation
+2026-06-02 12:27:38 [    INFO] ============================================================
+2026-06-02 12:27:38 [    INFO] Navigating to: https://way2automation.com/way2auto_jquery/index.php
+2026-06-02 12:27:40 [    INFO] ✓ Page URL is correct: https://way2automation.com/way2auto_jquery/index.php
+2026-06-02 12:27:40 [    INFO] ============================================================
+2026-06-02 12:27:40 [    INFO] Finished test: test_page_url_validation
+2026-06-02 12:27:40 [    INFO] ============================================================

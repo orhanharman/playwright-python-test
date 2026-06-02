@@ -1,0 +1,8 @@
+[32mINFO    [0m conftest:conftest.py:149 ============================================================
+[32mINFO    [0m conftest:conftest.py:150 Starting test: test_page_navigation
+[32mINFO    [0m conftest:conftest.py:151 ============================================================
+[32mINFO    [0m LoginPage:base_page.py:43 Navigating to: https://way2automation.com/way2auto_jquery/index.php
+[32mINFO    [0m tests.test_login:test_login.py:67 ✓ Page is navigable, title: Welcome to the Test Site
+[32mINFO    [0m conftest:conftest.py:155 ============================================================
+[32mINFO    [0m conftest:conftest.py:156 Finished test: test_page_navigation
+[32mINFO    [0m conftest:conftest.py:157 ============================================================
