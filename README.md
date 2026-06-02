@@ -2,12 +2,21 @@
 
 A comprehensive, enterprise-level test automation framework built with Playwright and Python, following Page Object Model (POM) architecture with advanced reporting, logging, and configuration management.
 
-# To start tests, follow the steps below:
+## 🚀 To start tests, follow the steps below:
 
-- Ensure that virtual env. is activated: source .venv/bin/activate
-- Install necessary Python packages: python3 -m pip install -r requirements.txt
-- To display Allure reports: npm i -g allure-commandline
-- Run tests as headed: HEADLESS=0 SLOW_MO=100 python3 -m pytest -q -s
+```bash
+# Ensure that virtual env. is activated:
+source .venv/bin/activate
+
+# Install necessary Python packages:
+python3 -m pip install -r requirements.txt
+
+# To display Allure reports:
+npm i -g allure-commandline
+
+# Run tests as headed:
+HEADLESS=0 SLOW_MO=100 python3 -m pytest -q -s
+```
 
 ## 📋 Features
 
