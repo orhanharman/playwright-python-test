@@ -1,0 +1,14 @@
+INFO     conftest:conftest.py:142 ============================================================
+INFO     conftest:conftest.py:143 Starting test: test_username_field_visible
+INFO     conftest:conftest.py:144 ============================================================
+INFO     LoginPage:base_page.py:43 Navigating to: https://way2automation.com/way2auto_jquery/index.php
+INFO     LoginPage:base_page.py:161 Checking visibility: input[name='username']
+WARNING  LoginPage:base_page.py:164 Element not visible input[name='username']: Locator.is_visible: Error: strict mode violation: locator("input[name='username']") resolved to 2 elements:
+    1) <input type="text" required="" name="username"/> aka locator("#login input[name=\"username\"]")
+    2) <input type="text" required="" name="username"/> aka locator("#load_box input[name=\"username\"]")
+
+Call log:
+    - checking visibility of locator("input[name='username']")
+INFO     conftest:conftest.py:148 ============================================================
+INFO     conftest:conftest.py:149 Finished test: test_username_field_visible
+INFO     conftest:conftest.py:150 ============================================================

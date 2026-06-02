@@ -1,0 +1,8 @@
+INFO     conftest:conftest.py:149 ============================================================
+INFO     conftest:conftest.py:150 Starting test: test_page_has_content
+INFO     conftest:conftest.py:151 ============================================================
+INFO     LoginPage:base_page.py:43 Navigating to: https://way2automation.com/way2auto_jquery/index.php
+INFO     tests.test_login:test_login.py:79 ✓ Page has content, length: 47385
+INFO     conftest:conftest.py:155 ============================================================
+INFO     conftest:conftest.py:156 Finished test: test_page_has_content
+INFO     conftest:conftest.py:157 ============================================================

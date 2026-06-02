@@ -1,0 +1,9 @@
+INFO     conftest:conftest.py:149 ============================================================
+INFO     conftest:conftest.py:150 Starting test: test_menu_items_present
+INFO     conftest:conftest.py:151 ============================================================
+INFO     HomePage:base_page.py:43 Navigating to: https://way2automation.com/way2auto_jquery/index.php
+INFO     HomePage:base_page.py:272 Found 47 elements: a
+INFO     tests.test_home:test_home.py:53 ✓ Menu items count: 47
+INFO     conftest:conftest.py:155 ============================================================
+INFO     conftest:conftest.py:156 Finished test: test_menu_items_present
+INFO     conftest:conftest.py:157 ============================================================

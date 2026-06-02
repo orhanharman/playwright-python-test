@@ -1,0 +1,10 @@
+INFO     conftest:conftest.py:142 ============================================================
+INFO     conftest:conftest.py:143 Starting test: test_registration_form_visible
+INFO     conftest:conftest.py:144 ============================================================
+INFO     HomePage:base_page.py:43 Navigating to: https://way2automation.com/way2auto_jquery/index.php
+INFO     HomePage:home_page.py:29 Checking if home page is loaded
+INFO     HomePage:base_page.py:161 Checking visibility: a img[alt='Way2automation']
+INFO     tests.test_registration:test_registration.py:29 ✓ Home page loaded, registration form should be accessible
+INFO     conftest:conftest.py:148 ============================================================
+INFO     conftest:conftest.py:149 Finished test: test_registration_form_visible
+INFO     conftest:conftest.py:150 ============================================================

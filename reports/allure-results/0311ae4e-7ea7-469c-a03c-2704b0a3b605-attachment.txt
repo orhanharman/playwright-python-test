@@ -1,0 +1,14 @@
+INFO     conftest:conftest.py:142 ============================================================
+INFO     conftest:conftest.py:143 Starting test: test_login_button_enabled
+INFO     conftest:conftest.py:144 ============================================================
+INFO     LoginPage:base_page.py:43 Navigating to: https://way2automation.com/way2auto_jquery/index.php
+INFO     LoginPage:base_page.py:179 Checking if enabled: //input[@type='submit']
+WARNING  LoginPage:base_page.py:182 Element not enabled //input[@type='submit']: Locator.is_enabled: Error: strict mode violation: locator("//input[@type='submit']") resolved to 2 elements:
+    1) <input type="submit" class="button" value="Submit"/> aka locator("#login").get_by_text("Submit")
+    2) <input type="submit" class="button" value="Submit"/> aka get_by_role("button", name="Submit")
+
+Call log:
+  - waiting for locator("//input[@type='submit']")
+INFO     conftest:conftest.py:148 ============================================================
+INFO     conftest:conftest.py:149 Finished test: test_login_button_enabled
+INFO     conftest:conftest.py:150 ============================================================

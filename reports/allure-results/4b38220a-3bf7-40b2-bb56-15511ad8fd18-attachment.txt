@@ -1,0 +1,37 @@
+[35mDEBUG   [0m asyncio:selector_events.py:64 Using selector: KqueueSelector
+[32mINFO    [0m conftest:conftest.py:149 ============================================================
+[32mINFO    [0m conftest:conftest.py:150 Starting test: test_complete_registration_form
+[32mINFO    [0m conftest:conftest.py:151 ============================================================
+[32mINFO    [0m utils.helpers:helpers.py:90 Test data loaded: /Users/orhan.harman/Documents/Automation/playwright-python/framework/test_data/registration_data.json
+[32mINFO    [0m RegistrationPage:base_page.py:43 Navigating to: https://way2automation.com/way2auto_jquery/index.php
+[32mINFO    [0m RegistrationPage:base_page.py:161 Checking visibility: form:has(input[name='name'])
+[32mINFO    [0m tests.test_registration:test_registration.py:33 ✓ Registration form is visible
+[32mINFO    [0m RegistrationPage:registration_page.py:48 Registering user: Orhan Test
+[32mINFO    [0m RegistrationPage:base_page.py:330 Waiting and filling: form:has(input[name='name']) input[name='name']
+[32mINFO    [0m RegistrationPage:base_page.py:213 Waiting for element visible: form:has(input[name='name']) input[name='name']
+[32mINFO    [0m RegistrationPage:base_page.py:71 Filling form:has(input[name='name']) input[name='name'] with: Orhan Test
+[32mINFO    [0m RegistrationPage:base_page.py:330 Waiting and filling: form:has(input[name='name']) input[name='phone']
+[32mINFO    [0m RegistrationPage:base_page.py:213 Waiting for element visible: form:has(input[name='name']) input[name='phone']
+[32mINFO    [0m RegistrationPage:base_page.py:71 Filling form:has(input[name='name']) input[name='phone'] with: 5551234567
+[32mINFO    [0m RegistrationPage:base_page.py:330 Waiting and filling: form:has(input[name='name']) input[name='email']
+[32mINFO    [0m RegistrationPage:base_page.py:213 Waiting for element visible: form:has(input[name='name']) input[name='email']
+[32mINFO    [0m RegistrationPage:base_page.py:71 Filling form:has(input[name='name']) input[name='email'] with: orhan.test@example.com
+[32mINFO    [0m RegistrationPage:base_page.py:213 Waiting for element visible: form:has(input[name='name']) select[name='country']
+[32mINFO    [0m RegistrationPage:base_page.py:104 Selecting 'United States' from form:has(input[name='name']) select[name='country']
+[32mINFO    [0m RegistrationPage:base_page.py:330 Waiting and filling: form:has(input[name='name']) input[name='city']
+[32mINFO    [0m RegistrationPage:base_page.py:213 Waiting for element visible: form:has(input[name='name']) input[name='city']
+[32mINFO    [0m RegistrationPage:base_page.py:71 Filling form:has(input[name='name']) input[name='city'] with: Istanbul
+[32mINFO    [0m RegistrationPage:base_page.py:330 Waiting and filling: form:has(input[name='name']) input[name='username']
+[32mINFO    [0m RegistrationPage:base_page.py:213 Waiting for element visible: form:has(input[name='name']) input[name='username']
+[32mINFO    [0m RegistrationPage:base_page.py:71 Filling form:has(input[name='name']) input[name='username'] with: orhanuser123
+[32mINFO    [0m RegistrationPage:base_page.py:330 Waiting and filling: form:has(input[name='name']) input[name='password']
+[32mINFO    [0m RegistrationPage:base_page.py:213 Waiting for element visible: form:has(input[name='name']) input[name='password']
+[32mINFO    [0m RegistrationPage:base_page.py:71 Filling form:has(input[name='name']) input[name='password'] with: Secr3tPass!
+[32mINFO    [0m RegistrationPage:registration_page.py:59 Submitting registration form
+[32mINFO    [0m RegistrationPage:base_page.py:55 Clicking on: form:has(input[name='name']) input[type='submit']
+[32mINFO    [0m tests.test_registration:test_registration.py:45 ✓ Registration form filled for: Orhan Test
+[32mINFO    [0m RegistrationPage:base_page.py:247 Page title: Welcome to the Test Site
+[32mINFO    [0m tests.test_registration:test_registration.py:49 ✓ Registration form submitted successfully
+[32mINFO    [0m conftest:conftest.py:155 ============================================================
+[32mINFO    [0m conftest:conftest.py:156 Finished test: test_complete_registration_form
+[32mINFO    [0m conftest:conftest.py:157 ============================================================

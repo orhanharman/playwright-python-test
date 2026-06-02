@@ -1,0 +1,9 @@
+INFO     conftest:conftest.py:149 ============================================================
+INFO     conftest:conftest.py:150 Starting test: test_complete_registration_form
+INFO     conftest:conftest.py:151 ============================================================
+INFO     utils.helpers:helpers.py:90 Test data loaded: /Users/orhan.harman/Documents/Automation/playwright-python/framework/test_data/registration_data.json
+INFO     RegistrationPage:base_page.py:43 Navigating to: https://way2automation.com/way2auto_jquery/index.php
+INFO     RegistrationPage:base_page.py:161 Checking visibility: form.ajaxsubmit
+INFO     conftest:conftest.py:155 ============================================================
+INFO     conftest:conftest.py:156 Finished test: test_complete_registration_form
+INFO     conftest:conftest.py:157 ============================================================

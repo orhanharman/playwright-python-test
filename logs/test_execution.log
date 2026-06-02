@@ -1,0 +1,374 @@
+[2026-06-01 23:12:32] [conftest] [INFO] ============================================================
+[2026-06-01 23:12:32] [conftest] [INFO] Starting test: test_home_page_loads
+[2026-06-01 23:12:32] [conftest] [INFO] ============================================================
+[2026-06-01 23:12:37] [conftest] [INFO] ============================================================
+[2026-06-01 23:12:37] [conftest] [INFO] Finished test: test_home_page_loads
+[2026-06-01 23:12:37] [conftest] [INFO] ============================================================
+[2026-06-01 23:12:37] [conftest] [INFO] ============================================================
+[2026-06-01 23:12:37] [conftest] [INFO] Starting test: test_home_page_title
+[2026-06-01 23:12:37] [conftest] [INFO] ============================================================
+[2026-06-01 23:12:42] [conftest] [INFO] ============================================================
+[2026-06-01 23:12:42] [conftest] [INFO] Finished test: test_home_page_title
+[2026-06-01 23:12:42] [conftest] [INFO] ============================================================
+[2026-06-01 23:12:42] [conftest] [INFO] ============================================================
+[2026-06-01 23:12:42] [conftest] [INFO] Starting test: test_menu_items_present
+[2026-06-01 23:12:42] [conftest] [INFO] ============================================================
+[2026-06-01 23:12:49] [conftest] [INFO] ============================================================
+[2026-06-01 23:12:49] [conftest] [INFO] Finished test: test_menu_items_present
+[2026-06-01 23:12:49] [conftest] [INFO] ============================================================
+[2026-06-01 23:12:49] [conftest] [INFO] ============================================================
+[2026-06-01 23:12:49] [conftest] [INFO] Starting test: test_home_page_url
+[2026-06-01 23:12:49] [conftest] [INFO] ============================================================
+[2026-06-01 23:12:53] [conftest] [INFO] ============================================================
+[2026-06-01 23:12:53] [conftest] [INFO] Finished test: test_home_page_url
+[2026-06-01 23:12:53] [conftest] [INFO] ============================================================
+[2026-06-01 23:12:53] [conftest] [INFO] ============================================================
+[2026-06-01 23:12:53] [conftest] [INFO] Starting test: test_login_page_title
+[2026-06-01 23:12:53] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:01] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:01] [conftest] [INFO] Finished test: test_login_page_title
+[2026-06-01 23:13:01] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:01] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:01] [conftest] [INFO] Starting test: test_login_form_visible
+[2026-06-01 23:13:01] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:05] [utils.helpers] [INFO] Screenshot saved: /Users/orhan.harman/Documents/Automation/playwright-python/framework/reports/screenshots/test_login_form_visible_20260601_231305.png
+[2026-06-01 23:13:05] [conftest] [ERROR] Test failed. Screenshot: /Users/orhan.harman/Documents/Automation/playwright-python/framework/reports/screenshots/test_login_form_visible_20260601_231305.png
+[2026-06-01 23:13:05] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:05] [conftest] [INFO] Finished test: test_login_form_visible
+[2026-06-01 23:13:05] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:05] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:05] [conftest] [INFO] Starting test: test_login_button_enabled
+[2026-06-01 23:13:05] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:10] [utils.helpers] [INFO] Screenshot saved: /Users/orhan.harman/Documents/Automation/playwright-python/framework/reports/screenshots/test_login_button_enabled_20260601_231310.png
+[2026-06-01 23:13:10] [conftest] [ERROR] Test failed. Screenshot: /Users/orhan.harman/Documents/Automation/playwright-python/framework/reports/screenshots/test_login_button_enabled_20260601_231310.png
+[2026-06-01 23:13:10] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:10] [conftest] [INFO] Finished test: test_login_button_enabled
+[2026-06-01 23:13:10] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:10] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:10] [conftest] [INFO] Starting test: test_login_page_url
+[2026-06-01 23:13:10] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:16] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:16] [conftest] [INFO] Finished test: test_login_page_url
+[2026-06-01 23:13:16] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:16] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:16] [conftest] [INFO] Starting test: test_username_field_visible
+[2026-06-01 23:13:16] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:21] [utils.helpers] [INFO] Screenshot saved: /Users/orhan.harman/Documents/Automation/playwright-python/framework/reports/screenshots/test_username_field_visible_20260601_231321.png
+[2026-06-01 23:13:21] [conftest] [ERROR] Test failed. Screenshot: /Users/orhan.harman/Documents/Automation/playwright-python/framework/reports/screenshots/test_username_field_visible_20260601_231321.png
+[2026-06-01 23:13:21] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:21] [conftest] [INFO] Finished test: test_username_field_visible
+[2026-06-01 23:13:21] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:21] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:21] [conftest] [INFO] Starting test: test_password_field_visible
+[2026-06-01 23:13:21] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:26] [utils.helpers] [INFO] Screenshot saved: /Users/orhan.harman/Documents/Automation/playwright-python/framework/reports/screenshots/test_password_field_visible_20260601_231326.png
+[2026-06-01 23:13:26] [conftest] [ERROR] Test failed. Screenshot: /Users/orhan.harman/Documents/Automation/playwright-python/framework/reports/screenshots/test_password_field_visible_20260601_231326.png
+[2026-06-01 23:13:26] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:26] [conftest] [INFO] Finished test: test_password_field_visible
+[2026-06-01 23:13:26] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:26] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:26] [conftest] [INFO] Starting test: test_registration_form_visible
+[2026-06-01 23:13:26] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:31] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:31] [conftest] [INFO] Finished test: test_registration_form_visible
+[2026-06-01 23:13:31] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:31] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:31] [conftest] [INFO] Starting test: test_page_title_validation
+[2026-06-01 23:13:31] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:38] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:38] [conftest] [INFO] Finished test: test_page_title_validation
+[2026-06-01 23:13:38] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:38] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:38] [conftest] [INFO] Starting test: test_page_url_validation
+[2026-06-01 23:13:38] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:43] [conftest] [INFO] ============================================================
+[2026-06-01 23:13:43] [conftest] [INFO] Finished test: test_page_url_validation
+[2026-06-01 23:13:43] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:08] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:08] [conftest] [INFO] Starting test: test_login_page_title
+[2026-06-01 23:14:08] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:14] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:14] [conftest] [INFO] Finished test: test_login_page_title
+[2026-06-01 23:14:14] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:14] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:14] [conftest] [INFO] Starting test: test_login_form_visible
+[2026-06-01 23:14:14] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:18] [utils.helpers] [INFO] Screenshot saved: /Users/orhan.harman/Documents/Automation/playwright-python/framework/reports/screenshots/test_login_form_visible_20260601_231418.png
+[2026-06-01 23:14:18] [conftest] [ERROR] Test failed. Screenshot: /Users/orhan.harman/Documents/Automation/playwright-python/framework/reports/screenshots/test_login_form_visible_20260601_231418.png
+[2026-06-01 23:14:18] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:18] [conftest] [INFO] Finished test: test_login_form_visible
+[2026-06-01 23:14:18] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:18] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:18] [conftest] [INFO] Starting test: test_login_button_enabled
+[2026-06-01 23:14:18] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:24] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:24] [conftest] [INFO] Finished test: test_login_button_enabled
+[2026-06-01 23:14:24] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:24] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:24] [conftest] [INFO] Starting test: test_login_page_url
+[2026-06-01 23:14:24] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:28] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:28] [conftest] [INFO] Finished test: test_login_page_url
+[2026-06-01 23:14:28] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:28] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:28] [conftest] [INFO] Starting test: test_username_field_visible
+[2026-06-01 23:14:28] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:33] [utils.helpers] [INFO] Screenshot saved: /Users/orhan.harman/Documents/Automation/playwright-python/framework/reports/screenshots/test_username_field_visible_20260601_231433.png
+[2026-06-01 23:14:33] [conftest] [ERROR] Test failed. Screenshot: /Users/orhan.harman/Documents/Automation/playwright-python/framework/reports/screenshots/test_username_field_visible_20260601_231433.png
+[2026-06-01 23:14:33] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:33] [conftest] [INFO] Finished test: test_username_field_visible
+[2026-06-01 23:14:33] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:33] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:33] [conftest] [INFO] Starting test: test_password_field_visible
+[2026-06-01 23:14:33] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:38] [utils.helpers] [INFO] Screenshot saved: /Users/orhan.harman/Documents/Automation/playwright-python/framework/reports/screenshots/test_password_field_visible_20260601_231437.png
+[2026-06-01 23:14:38] [conftest] [ERROR] Test failed. Screenshot: /Users/orhan.harman/Documents/Automation/playwright-python/framework/reports/screenshots/test_password_field_visible_20260601_231437.png
+[2026-06-01 23:14:38] [conftest] [INFO] ============================================================
+[2026-06-01 23:14:38] [conftest] [INFO] Finished test: test_password_field_visible
+[2026-06-01 23:14:38] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:18] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:18] [conftest] [INFO] Starting test: test_home_page_loads
+[2026-06-01 23:15:18] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:24] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:24] [conftest] [INFO] Finished test: test_home_page_loads
+[2026-06-01 23:15:24] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:24] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:24] [conftest] [INFO] Starting test: test_home_page_title
+[2026-06-01 23:15:24] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:28] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:28] [conftest] [INFO] Finished test: test_home_page_title
+[2026-06-01 23:15:28] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:28] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:28] [conftest] [INFO] Starting test: test_menu_items_present
+[2026-06-01 23:15:28] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:32] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:32] [conftest] [INFO] Finished test: test_menu_items_present
+[2026-06-01 23:15:32] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:32] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:32] [conftest] [INFO] Starting test: test_home_page_url
+[2026-06-01 23:15:32] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:37] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:37] [conftest] [INFO] Finished test: test_home_page_url
+[2026-06-01 23:15:37] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:37] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:37] [conftest] [INFO] Starting test: test_login_page_title
+[2026-06-01 23:15:37] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:41] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:41] [conftest] [INFO] Finished test: test_login_page_title
+[2026-06-01 23:15:41] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:41] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:41] [conftest] [INFO] Starting test: test_login_page_loads
+[2026-06-01 23:15:41] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:45] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:45] [conftest] [INFO] Finished test: test_login_page_loads
+[2026-06-01 23:15:45] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:45] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:45] [conftest] [INFO] Starting test: test_login_page_url
+[2026-06-01 23:15:45] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:50] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:50] [conftest] [INFO] Finished test: test_login_page_url
+[2026-06-01 23:15:50] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:50] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:50] [conftest] [INFO] Starting test: test_page_navigation
+[2026-06-01 23:15:50] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:54] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:54] [conftest] [INFO] Finished test: test_page_navigation
+[2026-06-01 23:15:54] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:54] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:54] [conftest] [INFO] Starting test: test_page_has_content
+[2026-06-01 23:15:54] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:59] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:59] [conftest] [INFO] Finished test: test_page_has_content
+[2026-06-01 23:15:59] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:59] [conftest] [INFO] ============================================================
+[2026-06-01 23:15:59] [conftest] [INFO] Starting test: test_registration_form_visible
+[2026-06-01 23:15:59] [conftest] [INFO] ============================================================
+[2026-06-01 23:16:04] [conftest] [INFO] ============================================================
+[2026-06-01 23:16:04] [conftest] [INFO] Finished test: test_registration_form_visible
+[2026-06-01 23:16:04] [conftest] [INFO] ============================================================
+[2026-06-01 23:16:04] [conftest] [INFO] ============================================================
+[2026-06-01 23:16:04] [conftest] [INFO] Starting test: test_page_title_validation
+[2026-06-01 23:16:04] [conftest] [INFO] ============================================================
+[2026-06-01 23:16:08] [conftest] [INFO] ============================================================
+[2026-06-01 23:16:08] [conftest] [INFO] Finished test: test_page_title_validation
+[2026-06-01 23:16:08] [conftest] [INFO] ============================================================
+[2026-06-01 23:16:08] [conftest] [INFO] ============================================================
+[2026-06-01 23:16:08] [conftest] [INFO] Starting test: test_page_url_validation
+[2026-06-01 23:16:08] [conftest] [INFO] ============================================================
+[2026-06-01 23:16:12] [conftest] [INFO] ============================================================
+[2026-06-01 23:16:12] [conftest] [INFO] Finished test: test_page_url_validation
+[2026-06-01 23:16:12] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:29] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:29] [conftest] [INFO] Starting test: test_home_page_loads
+[2026-06-01 23:27:29] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:35] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:35] [conftest] [INFO] Finished test: test_home_page_loads
+[2026-06-01 23:27:35] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:35] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:35] [conftest] [INFO] Starting test: test_home_page_title
+[2026-06-01 23:27:35] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:40] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:40] [conftest] [INFO] Finished test: test_home_page_title
+[2026-06-01 23:27:40] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:40] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:40] [conftest] [INFO] Starting test: test_menu_items_present
+[2026-06-01 23:27:40] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:44] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:44] [conftest] [INFO] Finished test: test_menu_items_present
+[2026-06-01 23:27:44] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:44] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:44] [conftest] [INFO] Starting test: test_home_page_url
+[2026-06-01 23:27:44] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:50] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:50] [conftest] [INFO] Finished test: test_home_page_url
+[2026-06-01 23:27:50] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:50] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:50] [conftest] [INFO] Starting test: test_login_page_title
+[2026-06-01 23:27:50] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:54] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:54] [conftest] [INFO] Finished test: test_login_page_title
+[2026-06-01 23:27:54] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:54] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:54] [conftest] [INFO] Starting test: test_login_page_loads
+[2026-06-01 23:27:54] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:59] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:59] [conftest] [INFO] Finished test: test_login_page_loads
+[2026-06-01 23:27:59] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:59] [conftest] [INFO] ============================================================
+[2026-06-01 23:27:59] [conftest] [INFO] Starting test: test_login_page_url
+[2026-06-01 23:27:59] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:04] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:04] [conftest] [INFO] Finished test: test_login_page_url
+[2026-06-01 23:28:04] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:04] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:04] [conftest] [INFO] Starting test: test_page_navigation
+[2026-06-01 23:28:04] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:08] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:08] [conftest] [INFO] Finished test: test_page_navigation
+[2026-06-01 23:28:08] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:08] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:08] [conftest] [INFO] Starting test: test_page_has_content
+[2026-06-01 23:28:08] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:13] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:13] [conftest] [INFO] Finished test: test_page_has_content
+[2026-06-01 23:28:13] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:13] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:13] [conftest] [INFO] Starting test: test_complete_registration_form
+[2026-06-01 23:28:13] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:13] [utils.helpers] [INFO] Test data loaded: /Users/orhan.harman/Documents/Automation/playwright-python/framework/test_data/registration_data.json
+[2026-06-01 23:28:30] [utils.helpers] [INFO] Screenshot saved: /Users/orhan.harman/Documents/Automation/playwright-python/framework/reports/screenshots/test_complete_registration_form_20260601_232829.png
+[2026-06-01 23:28:30] [conftest] [ERROR] Test failed. Screenshot: /Users/orhan.harman/Documents/Automation/playwright-python/framework/reports/screenshots/test_complete_registration_form_20260601_232829.png
+[2026-06-01 23:28:30] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:30] [conftest] [INFO] Finished test: test_complete_registration_form
+[2026-06-01 23:28:30] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:30] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:30] [conftest] [INFO] Starting test: test_registration_form_visible
+[2026-06-01 23:28:30] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:36] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:36] [conftest] [INFO] Finished test: test_registration_form_visible
+[2026-06-01 23:28:36] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:36] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:36] [conftest] [INFO] Starting test: test_page_title_validation
+[2026-06-01 23:28:36] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:42] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:42] [conftest] [INFO] Finished test: test_page_title_validation
+[2026-06-01 23:28:42] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:42] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:42] [conftest] [INFO] Starting test: test_page_url_validation
+[2026-06-01 23:28:42] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:48] [conftest] [INFO] ============================================================
+[2026-06-01 23:28:48] [conftest] [INFO] Finished test: test_page_url_validation
+[2026-06-01 23:28:48] [conftest] [INFO] ============================================================
+[2026-06-01 23:29:18] [conftest] [INFO] ============================================================
+[2026-06-01 23:29:18] [conftest] [INFO] Starting test: test_complete_registration_form
+[2026-06-01 23:29:18] [conftest] [INFO] ============================================================
+[2026-06-01 23:29:19] [utils.helpers] [INFO] Test data loaded: /Users/orhan.harman/Documents/Automation/playwright-python/framework/test_data/registration_data.json
+[2026-06-01 23:29:28] [conftest] [INFO] ============================================================
+[2026-06-01 23:29:28] [conftest] [INFO] Finished test: test_complete_registration_form
+[2026-06-01 23:29:28] [conftest] [INFO] ============================================================
+[2026-06-01 23:29:36] [conftest] [INFO] ============================================================
+[2026-06-01 23:29:36] [conftest] [INFO] Starting test: test_home_page_loads
+[2026-06-01 23:29:36] [conftest] [INFO] ============================================================
+[2026-06-01 23:29:43] [conftest] [INFO] ============================================================
+[2026-06-01 23:29:43] [conftest] [INFO] Finished test: test_home_page_loads
+[2026-06-01 23:29:43] [conftest] [INFO] ============================================================
+[2026-06-01 23:29:43] [conftest] [INFO] ============================================================
+[2026-06-01 23:29:43] [conftest] [INFO] Starting test: test_home_page_title
+[2026-06-01 23:29:43] [conftest] [INFO] ============================================================
+[2026-06-01 23:29:49] [conftest] [INFO] ============================================================
+[2026-06-01 23:29:49] [conftest] [INFO] Finished test: test_home_page_title
+[2026-06-01 23:29:49] [conftest] [INFO] ============================================================
+[2026-06-01 23:29:49] [conftest] [INFO] ============================================================
+[2026-06-01 23:29:49] [conftest] [INFO] Starting test: test_menu_items_present
+[2026-06-01 23:29:49] [conftest] [INFO] ============================================================
+[2026-06-01 23:29:56] [conftest] [INFO] ============================================================
+[2026-06-01 23:29:56] [conftest] [INFO] Finished test: test_menu_items_present
+[2026-06-01 23:29:56] [conftest] [INFO] ============================================================
+[2026-06-01 23:29:56] [conftest] [INFO] ============================================================
+[2026-06-01 23:29:56] [conftest] [INFO] Starting test: test_home_page_url
+[2026-06-01 23:29:56] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:04] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:04] [conftest] [INFO] Finished test: test_home_page_url
+[2026-06-01 23:30:04] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:04] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:04] [conftest] [INFO] Starting test: test_login_page_title
+[2026-06-01 23:30:04] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:10] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:10] [conftest] [INFO] Finished test: test_login_page_title
+[2026-06-01 23:30:10] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:10] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:10] [conftest] [INFO] Starting test: test_login_page_loads
+[2026-06-01 23:30:10] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:16] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:16] [conftest] [INFO] Finished test: test_login_page_loads
+[2026-06-01 23:30:16] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:16] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:16] [conftest] [INFO] Starting test: test_login_page_url
+[2026-06-01 23:30:16] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:22] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:22] [conftest] [INFO] Finished test: test_login_page_url
+[2026-06-01 23:30:22] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:22] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:22] [conftest] [INFO] Starting test: test_page_navigation
+[2026-06-01 23:30:22] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:29] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:29] [conftest] [INFO] Finished test: test_page_navigation
+[2026-06-01 23:30:29] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:29] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:29] [conftest] [INFO] Starting test: test_page_has_content
+[2026-06-01 23:30:29] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:36] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:36] [conftest] [INFO] Finished test: test_page_has_content
+[2026-06-01 23:30:36] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:36] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:36] [conftest] [INFO] Starting test: test_complete_registration_form
+[2026-06-01 23:30:36] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:36] [utils.helpers] [INFO] Test data loaded: /Users/orhan.harman/Documents/Automation/playwright-python/framework/test_data/registration_data.json
+[2026-06-01 23:30:45] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:45] [conftest] [INFO] Finished test: test_complete_registration_form
+[2026-06-01 23:30:45] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:45] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:45] [conftest] [INFO] Starting test: test_registration_form_visible
+[2026-06-01 23:30:45] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:53] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:53] [conftest] [INFO] Finished test: test_registration_form_visible
+[2026-06-01 23:30:53] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:53] [conftest] [INFO] ============================================================
+[2026-06-01 23:30:53] [conftest] [INFO] Starting test: test_page_title_validation
+[2026-06-01 23:30:53] [conftest] [INFO] ============================================================
+[2026-06-01 23:31:00] [conftest] [INFO] ============================================================
+[2026-06-01 23:31:00] [conftest] [INFO] Finished test: test_page_title_validation
+[2026-06-01 23:31:00] [conftest] [INFO] ============================================================
+[2026-06-01 23:31:00] [conftest] [INFO] ============================================================
+[2026-06-01 23:31:00] [conftest] [INFO] Starting test: test_page_url_validation
+[2026-06-01 23:31:00] [conftest] [INFO] ============================================================
+[2026-06-01 23:31:07] [conftest] [INFO] ============================================================
+[2026-06-01 23:31:07] [conftest] [INFO] Finished test: test_page_url_validation
+[2026-06-01 23:31:07] [conftest] [INFO] ============================================================
+[2026-06-01 23:36:35] [conftest] [INFO] ============================================================
+[2026-06-01 23:36:35] [conftest] [INFO] Starting test: test_complete_registration_form
+[2026-06-01 23:36:35] [conftest] [INFO] ============================================================
+[2026-06-01 23:36:35] [utils.helpers] [INFO] Test data loaded: /Users/orhan.harman/Documents/Automation/playwright-python/framework/test_data/registration_data.json
+[2026-06-01 23:36:44] [conftest] [INFO] ============================================================
+[2026-06-01 23:36:44] [conftest] [INFO] Finished test: test_complete_registration_form
+[2026-06-01 23:36:44] [conftest] [INFO] ============================================================

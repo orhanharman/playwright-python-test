@@ -1,0 +1,14 @@
+INFO     conftest:conftest.py:142 ============================================================
+INFO     conftest:conftest.py:143 Starting test: test_password_field_visible
+INFO     conftest:conftest.py:144 ============================================================
+INFO     LoginPage:base_page.py:43 Navigating to: https://way2automation.com/way2auto_jquery/index.php
+INFO     LoginPage:base_page.py:161 Checking visibility: input[name='password']
+WARNING  LoginPage:base_page.py:164 Element not visible input[name='password']: Locator.is_visible: Error: strict mode violation: locator("input[name='password']") resolved to 2 elements:
+    1) <input required="" type="password" name="password"/> aka locator("#login input[name=\"password\"]")
+    2) <input required="" type="password" name="password"/> aka locator("#load_box input[name=\"password\"]")
+
+Call log:
+    - checking visibility of locator("input[name='password']")
+INFO     conftest:conftest.py:148 ============================================================
+INFO     conftest:conftest.py:149 Finished test: test_password_field_visible
+INFO     conftest:conftest.py:150 ============================================================

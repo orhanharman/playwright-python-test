@@ -1,0 +1,23 @@
+{
+  "name": "playwright-pom-framework",
+  "version": "1.0.0",
+  "description": "Production-ready Playwright framework with Page Object Model",
+  "main": "index.js",
+  "scripts": {
+    "allure:report": "allure serve reports/allure-results",
+    "allure:generate": "allure generate reports/allure-results -o reports/allure-report",
+    "allure:clean": "allure clean"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "automation",
+    "pom",
+    "allure"
+  ],
+  "author": "Automation Team",
+  "license": "MIT",
+  "devDependencies": {
+    "allure-commandline": "^2.25.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "valid_login": {
+    "username": "admin",
+    "password": "admin"
+  },
+  "invalid_username": {
+    "username": "invalid_user",
+    "password": "admin"
+  },
+  "invalid_password": {
+    "username": "admin",
+    "password": "invalid_pass"
+  },
+  "empty_credentials": {
+    "username": "",
+    "password": ""
+  }
+}

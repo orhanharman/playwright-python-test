@@ -1,0 +1,29 @@
+{
+  "valid_registration": {
+    "name": "John Doe",
+    "phone": "1234567890",
+    "email": "john.doe@example.com",
+    "country": "United States",
+    "city": "New York",
+    "username": "johndoe123",
+    "password": "Password@123"
+  },
+  "test_registration": {
+    "name": "Orhan Test",
+    "phone": "5551234567",
+    "email": "orhan.test@example.com",
+    "country": "United States",
+    "city": "Istanbul",
+    "username": "orhanuser123",
+    "password": "Secr3tPass!"
+  },
+  "uk_registration": {
+    "name": "Test User",
+    "phone": "5551234567",
+    "email": "testuser@example.com",
+    "country": "United Kingdom",
+    "city": "London",
+    "username": "testuser123",
+    "password": "TestPass@123"
+  }
+}

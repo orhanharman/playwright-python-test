@@ -1,0 +1,36 @@
+INFO     conftest:conftest.py:149 ============================================================
+INFO     conftest:conftest.py:150 Starting test: test_complete_registration_form
+INFO     conftest:conftest.py:151 ============================================================
+INFO     utils.helpers:helpers.py:90 Test data loaded: /Users/orhan.harman/Documents/Automation/playwright-python/framework/test_data/registration_data.json
+INFO     RegistrationPage:base_page.py:43 Navigating to: https://way2automation.com/way2auto_jquery/index.php
+INFO     RegistrationPage:base_page.py:161 Checking visibility: form:has(input[name='name'])
+INFO     tests.test_registration:test_registration.py:33 ✓ Registration form is visible
+INFO     RegistrationPage:registration_page.py:48 Registering user: Orhan Test
+INFO     RegistrationPage:base_page.py:330 Waiting and filling: form:has(input[name='name']) input[name='name']
+INFO     RegistrationPage:base_page.py:213 Waiting for element visible: form:has(input[name='name']) input[name='name']
+INFO     RegistrationPage:base_page.py:71 Filling form:has(input[name='name']) input[name='name'] with: Orhan Test
+INFO     RegistrationPage:base_page.py:330 Waiting and filling: form:has(input[name='name']) input[name='phone']
+INFO     RegistrationPage:base_page.py:213 Waiting for element visible: form:has(input[name='name']) input[name='phone']
+INFO     RegistrationPage:base_page.py:71 Filling form:has(input[name='name']) input[name='phone'] with: 5551234567
+INFO     RegistrationPage:base_page.py:330 Waiting and filling: form:has(input[name='name']) input[name='email']
+INFO     RegistrationPage:base_page.py:213 Waiting for element visible: form:has(input[name='name']) input[name='email']
+INFO     RegistrationPage:base_page.py:71 Filling form:has(input[name='name']) input[name='email'] with: orhan.test@example.com
+INFO     RegistrationPage:base_page.py:213 Waiting for element visible: form:has(input[name='name']) select[name='country']
+INFO     RegistrationPage:base_page.py:104 Selecting 'United States' from form:has(input[name='name']) select[name='country']
+INFO     RegistrationPage:base_page.py:330 Waiting and filling: form:has(input[name='name']) input[name='city']
+INFO     RegistrationPage:base_page.py:213 Waiting for element visible: form:has(input[name='name']) input[name='city']
+INFO     RegistrationPage:base_page.py:71 Filling form:has(input[name='name']) input[name='city'] with: Istanbul
+INFO     RegistrationPage:base_page.py:330 Waiting and filling: form:has(input[name='name']) input[name='username']
+INFO     RegistrationPage:base_page.py:213 Waiting for element visible: form:has(input[name='name']) input[name='username']
+INFO     RegistrationPage:base_page.py:71 Filling form:has(input[name='name']) input[name='username'] with: orhanuser123
+INFO     RegistrationPage:base_page.py:330 Waiting and filling: form:has(input[name='name']) input[name='password']
+INFO     RegistrationPage:base_page.py:213 Waiting for element visible: form:has(input[name='name']) input[name='password']
+INFO     RegistrationPage:base_page.py:71 Filling form:has(input[name='name']) input[name='password'] with: Secr3tPass!
+INFO     RegistrationPage:registration_page.py:59 Submitting registration form
+INFO     RegistrationPage:base_page.py:55 Clicking on: form:has(input[name='name']) input[type='submit']
+INFO     tests.test_registration:test_registration.py:45 ✓ Registration form filled for: Orhan Test
+INFO     RegistrationPage:base_page.py:247 Page title: Welcome to the Test Site
+INFO     tests.test_registration:test_registration.py:49 ✓ Registration form submitted successfully
+INFO     conftest:conftest.py:155 ============================================================
+INFO     conftest:conftest.py:156 Finished test: test_complete_registration_form
+INFO     conftest:conftest.py:157 ============================================================

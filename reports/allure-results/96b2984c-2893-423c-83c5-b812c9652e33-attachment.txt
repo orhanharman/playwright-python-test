@@ -1,0 +1,9 @@
+INFO     conftest:conftest.py:149 ============================================================
+INFO     conftest:conftest.py:150 Starting test: test_registration_form_visible
+INFO     conftest:conftest.py:151 ============================================================
+INFO     RegistrationPage:base_page.py:43 Navigating to: https://way2automation.com/way2auto_jquery/index.php
+INFO     RegistrationPage:base_page.py:161 Checking visibility: form.ajaxsubmit
+INFO     tests.test_registration:test_registration.py:60 ✓ Registration form is visible
+INFO     conftest:conftest.py:155 ============================================================
+INFO     conftest:conftest.py:156 Finished test: test_registration_form_visible
+INFO     conftest:conftest.py:157 ============================================================

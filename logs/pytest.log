@@ -1,0 +1,37 @@
+2026-06-01 23:36:33 [   DEBUG] Using selector: KqueueSelector
+2026-06-01 23:36:35 [    INFO] ============================================================
+2026-06-01 23:36:35 [    INFO] Starting test: test_complete_registration_form
+2026-06-01 23:36:35 [    INFO] ============================================================
+2026-06-01 23:36:35 [    INFO] Test data loaded: /Users/orhan.harman/Documents/Automation/playwright-python/framework/test_data/registration_data.json
+2026-06-01 23:36:35 [    INFO] Navigating to: https://way2automation.com/way2auto_jquery/index.php
+2026-06-01 23:36:42 [    INFO] Checking visibility: form:has(input[name='name'])
+2026-06-01 23:36:42 [    INFO] ✓ Registration form is visible
+2026-06-01 23:36:42 [    INFO] Registering user: Orhan Test
+2026-06-01 23:36:42 [    INFO] Waiting and filling: form:has(input[name='name']) input[name='name']
+2026-06-01 23:36:42 [    INFO] Waiting for element visible: form:has(input[name='name']) input[name='name']
+2026-06-01 23:36:42 [    INFO] Filling form:has(input[name='name']) input[name='name'] with: Orhan Test
+2026-06-01 23:36:42 [    INFO] Waiting and filling: form:has(input[name='name']) input[name='phone']
+2026-06-01 23:36:42 [    INFO] Waiting for element visible: form:has(input[name='name']) input[name='phone']
+2026-06-01 23:36:42 [    INFO] Filling form:has(input[name='name']) input[name='phone'] with: 5551234567
+2026-06-01 23:36:42 [    INFO] Waiting and filling: form:has(input[name='name']) input[name='email']
+2026-06-01 23:36:42 [    INFO] Waiting for element visible: form:has(input[name='name']) input[name='email']
+2026-06-01 23:36:42 [    INFO] Filling form:has(input[name='name']) input[name='email'] with: orhan.test@example.com
+2026-06-01 23:36:42 [    INFO] Waiting for element visible: form:has(input[name='name']) select[name='country']
+2026-06-01 23:36:42 [    INFO] Selecting 'United States' from form:has(input[name='name']) select[name='country']
+2026-06-01 23:36:42 [    INFO] Waiting and filling: form:has(input[name='name']) input[name='city']
+2026-06-01 23:36:42 [    INFO] Waiting for element visible: form:has(input[name='name']) input[name='city']
+2026-06-01 23:36:42 [    INFO] Filling form:has(input[name='name']) input[name='city'] with: Istanbul
+2026-06-01 23:36:42 [    INFO] Waiting and filling: form:has(input[name='name']) input[name='username']
+2026-06-01 23:36:42 [    INFO] Waiting for element visible: form:has(input[name='name']) input[name='username']
+2026-06-01 23:36:42 [    INFO] Filling form:has(input[name='name']) input[name='username'] with: orhanuser123
+2026-06-01 23:36:42 [    INFO] Waiting and filling: form:has(input[name='name']) input[name='password']
+2026-06-01 23:36:42 [    INFO] Waiting for element visible: form:has(input[name='name']) input[name='password']
+2026-06-01 23:36:42 [    INFO] Filling form:has(input[name='name']) input[name='password'] with: Secr3tPass!
+2026-06-01 23:36:42 [    INFO] Submitting registration form
+2026-06-01 23:36:42 [    INFO] Clicking on: form:has(input[name='name']) input[type='submit']
+2026-06-01 23:36:44 [    INFO] ✓ Registration form filled for: Orhan Test
+2026-06-01 23:36:44 [    INFO] Page title: Welcome to the Test Site
+2026-06-01 23:36:44 [    INFO] ✓ Registration form submitted successfully
+2026-06-01 23:36:44 [    INFO] ============================================================
+2026-06-01 23:36:44 [    INFO] Finished test: test_complete_registration_form
+2026-06-01 23:36:44 [    INFO] ============================================================

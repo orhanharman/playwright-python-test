@@ -1,0 +1,9 @@
+INFO     conftest:conftest.py:142 ============================================================
+INFO     conftest:conftest.py:143 Starting test: test_login_page_url
+INFO     conftest:conftest.py:144 ============================================================
+INFO     LoginPage:base_page.py:43 Navigating to: https://way2automation.com/way2auto_jquery/index.php
+INFO     LoginPage:base_page.py:258 Current URL: https://way2automation.com/way2auto_jquery/index.php
+INFO     tests.test_login:test_login.py:55 ✓ Page URL verified: https://way2automation.com/way2auto_jquery/index.php
+INFO     conftest:conftest.py:148 ============================================================
+INFO     conftest:conftest.py:149 Finished test: test_login_page_url
+INFO     conftest:conftest.py:150 ============================================================
